@@ -1,0 +1,6 @@
+{
+  "name": "Cyber Fraud Detection and Digital Evidence Preservation Platform",
+  "description": "A secure national platform for citizen complaints, AI-powered investigation processing, digital forensics preservation, investigator workflows, and court-ready reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
